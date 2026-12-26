@@ -1,0 +1,24 @@
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\bin\Debug\PlistaAval1MacielJoao.exe.config
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\bin\Debug\PlistaAval1MacielJoao.exe
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\bin\Debug\PlistaAval1MacielJoao.pdb
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.csproj.AssemblyReference.cache
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.Form1.resources
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.Properties.Resources.resources
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.csproj.GenerateResource.cache
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.csproj.CoreCompileInputs.cache
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.exe
+D:\2 DS\DS\PAvaliativas\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.pdb
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\bin\Debug\PlistaAval1MacielJoao.exe.config
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\bin\Debug\PlistaAval1MacielJoao.exe
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\bin\Debug\PlistaAval1MacielJoao.pdb
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.csproj.AssemblyReference.cache
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.Form1.resources
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.frmexerc1.resources
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.frmexerc4.resources
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.Properties.Resources.resources
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.csproj.GenerateResource.cache
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.csproj.CoreCompileInputs.cache
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.exe
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.pdb
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.frmexerc2.resources
+D:\escola\2025\DS\PlistaAval1MacielJoao\PlistaAval1MacielJoao\obj\Debug\PlistaAval1MacielJoao.frmexerc3.resources

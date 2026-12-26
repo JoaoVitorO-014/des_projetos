@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Boas-vindas</title>
+</head>
+
+<body >
+
+    <h1>pagina teste</h1>
+
+    <p>Digite o valor do produto:</p>
+
+    <input type="number" id="valor" placeholder="Digite o valor do produto">
+    <br><br>
+
+    <br><br>
+
+    <button onclick="teste()">Exibir mensagem</button>
+
+    <script>
+       
+       function teste() {
+
+            let valor = Number(document.getElementById("valor").value);
+            let resultado =valor * 0.85;
+            alert ("O valor com desconto sera,"+resultado+"");
+
+
+
+
+        }
+    </script>
+
+</body>
+</html>
+
