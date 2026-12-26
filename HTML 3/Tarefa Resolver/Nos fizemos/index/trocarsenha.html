@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trocar Senha</title>
+
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <main class="auth-container">
+    <section class="auth-card">
+      <h1>Lanchonete</h1>
+      <h2>Trocar Senha</h2>
+
+      <form id="trocarSenhaForm" class="form-card">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="Seu e-mail" required />
+
+        <label for="novaSenha">Nova Senha</label>
+        <input type="password" id="novaSenha" placeholder="******" required />
+
+        <label for="confirmSenha">Confirmar Nova Senha</label>
+        <input type="password" id="confirmSenha" placeholder="******" required />
+
+        <button type="submit">Alterar Senha</button>
+
+        <button type="button" onclick="window.location.href='index.html'">
+          Voltar ao Login
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <script src="../js/trocarSenha.js"></script>
+</body>
+</html>

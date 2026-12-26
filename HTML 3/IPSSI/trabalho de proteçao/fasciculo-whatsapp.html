@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golpes no WhatsApp – Fascículo de Segurança</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Han+Sans&family=Nunito:wght@400;700;900&family=Oswald:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f5d9c8;
+    --white: #ffffff;
+    --red: #cc1f1f;
+    --dark: #1a1a1a;
+    --gray-box: #ede8e4;
+    --accent: #1a1a1a;
+    --green: #2d7a2d;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #e8cbb5;
+    font-family: 'Nunito', sans-serif;
+    color: var(--dark);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  /* ── PAGE ── */
+  .page {
+    background: var(--bg);
+    width: 500px;
+    min-height: 700px;
+    padding: 48px 36px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    border-bottom: 3px solid #c9a48a;
+  }
+
+  .page.white-bg {
+    background: var(--white);
+  }
+
+  .page.section-break {
+    background: var(--bg);
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+  }
+
+  /* ── BROWSER MOCKUP ── */
+  .browser {
+    background: white;
+    border-radius: 16px;
+    border: 2.5px solid #ccc;
+    overflow: hidden;
+    width: 100%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+  }
+  .browser-bar {
+    background: #f0f0f0;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1.5px solid #ddd;
+  }
+  .dots { display: flex; gap: 6px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #ccc; }
+  .expand-icon { font-size: 16px; color: #555; }
+  .browser-content { padding: 28px 24px; }
+
+  /* ── HEADINGS ── */
+  .title-red {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 72px;
+    line-height: 0.92;
+    color: var(--red);
+    font-style: italic;
+    letter-spacing: -1px;
+  }
+  .title-red.smaller { font-size: 54px; }
+  .title-red.big { font-size: 80px; }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    line-height: 1;
+    color: var(--red);
+    font-style: italic;
+  }
+
+  /* ── BODY TEXT ── */
+  .lead {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--dark);
+  }
+  .lead strong { font-weight: 900; }
+
+  /* ── LIST (» bullets) ── */
+  .tip-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .tip-list li { font-size: 15px; line-height: 1.5; display: flex; gap: 8px; }
+  .tip-list li::before { content: "»"; color: var(--red); font-weight: 900; font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+  .tip-list li.sub { padding-left: 28px; font-size: 14px; }
+  .tip-list li.sub::before { content: "▪"; font-size: 14px; }
+
+  /* ── INFO BOX ── */
+  .info-box {
+    background: var(--gray-box);
+    border-radius: 16px;
+    padding: 20px 22px;
+    width: 100%;
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+  .info-box .dot-bar { display: flex; gap: 6px; margin-bottom: 12px; }
+  .info-box .dot-bar span { width: 10px; height: 10px; border-radius: 50%; background: #999; display: block; }
+  .big-initial {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    line-height: 1;
+    float: left;
+    margin-right: 6px;
+    margin-top: 2px;
+    color: var(--dark);
+  }
+
+  /* ── GOLPE CARD ── */
+  .golpe-card {
+    background: white;
+    border-radius: 18px;
+    padding: 24px;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    border-left: 6px solid var(--red);
+  }
+  .golpe-card .golpe-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    font-style: italic;
+    color: var(--red);
+    line-height: 1;
+  }
+  .golpe-card .golpe-body { font-size: 14.5px; line-height: 1.6; }
+  .golpe-card .golpe-rule {
+    background: var(--gray-box);
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  /* ── ILLUSTRATION SVG WRAPPER ── */
+  .illo { width: 100%; display: flex; justify-content: center; margin: 4px 0; }
+  .illo svg, .illo img { max-width: 240px; }
+
+  /* ── PRODUÇÃO FOOTER ── */
+  .prod-footer {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: var(--dark);
+    margin-top: auto;
+    padding-top: 24px;
+    text-align: center;
+    width: 100%;
+  }
+  .prod-footer small { font-size: 13px; display: block; font-family: 'Nunito', sans-serif; font-weight: 700; letter-spacing: 0; margin-bottom: 4px; }
+
+  /* ── EMERGENCY BOX ── */
+  .emergency {
+    background: #fff3cd;
+    border: 2.5px solid #f0ad00;
+    border-radius: 14px;
+    padding: 18px 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    width: 100%;
+  }
+  .emergency strong { color: #9a4f00; }
+
+  /* ── STEP BOX ── */
+  .step-box {
+    background: white;
+    border-radius: 14px;
+    padding: 18px 20px;
+    width: 100%;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    border-top: 4px solid var(--red);
+  }
+  .step-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    color: var(--red);
+    line-height: 1;
+    flex-shrink: 0;
+  }
+  .step-content { font-size: 14.5px; line-height: 1.6; }
+  .step-content strong { font-weight: 900; font-size: 15px; }
+
+  /* ── SAIBA MAIS ── */
+  .saiba-mais {
+    background: #fce8e0;
+    border-radius: 16px;
+    padding: 20px 22px;
+    width: 100%;
+    font-size: 14.5px;
+    line-height: 1.7;
+  }
+  .saiba-mais a { color: var(--red); font-weight: 700; }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════
+     CAPA
+══════════════════════════════════ -->
+<div class="page" style="min-height:760px; justify-content:space-between;">
+
+  <div class="browser" style="flex:1;">
+    <div class="browser-bar">
+      <div class="dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+      <div class="expand-icon">⤢</div>
+    </div>
+    <div class="browser-content" style="text-align:center; padding:36px 24px 32px;">
+      <div class="title-red big" style="font-size:90px; text-align:center; line-height:0.9;">Golpes no<br>WhatsApp</div>
+
+      <!-- Illustration: phone with alert -->
+      <div class="illo" style="margin:28px 0;">
+        <svg viewBox="0 0 260 260" width="230" xmlns="http://www.w3.org/2000/svg">
+          <!-- Phone body -->
+          <rect x="70" y="20" width="120" height="210" rx="22" ry="22" fill="#2d2d2d"/>
+          <rect x="78" y="32" width="104" height="186" rx="14" ry="14" fill="#25d366"/>
+          <!-- Screen content: WhatsApp icon suggestion -->
+          <rect x="85" y="42" width="90" height="166" rx="10" ry="10" fill="#075e54"/>
+          <!-- Chat bubbles -->
+          <rect x="92" y="55" width="66" height="22" rx="8" ry="8" fill="white" opacity="0.9"/>
+          <rect x="102" y="83" width="70" height="22" rx="8" ry="8" fill="#dcf8c6"/>
+          <rect x="92" y="110" width="58" height="22" rx="8" ry="8" fill="white" opacity="0.9"/>
+          <!-- Alert triangle on top-right -->
+          <circle cx="190" cy="55" r="28" fill="#cc1f1f"/>
+          <text x="190" y="48" text-anchor="middle" font-size="22" fill="white" font-weight="900">!</text>
+          <text x="190" y="68" text-anchor="middle" font-size="12" fill="white" font-weight="700">GOLPE</text>
+          <!-- Villain figure (simple) -->
+          <circle cx="50" cy="170" r="22" fill="#6b21a8"/>
+          <text x="50" y="177" text-anchor="middle" font-size="22">😈</text>
+          <line x1="72" y1="165" x2="88" y2="155" stroke="#6b21a8" stroke-width="3"/>
+          <!-- Money flying away -->
+          <text x="195" y="140" font-size="24">💸</text>
+          <text x="210" y="165" font-size="20">💸</text>
+          <text x="200" y="188" font-size="16">💸</text>
+        </svg>
+      </div>
+
+      <div style="font-family:'Nunito', sans-serif; font-size:15px; font-weight:700; color:#555; margin-top:8px;">
+        Produção:
+      </div>
+      <div style="font-family:'Bebas Neue', sans-serif; font-size:24px; letter-spacing:1px; margin-top:4px;">
+        Cartilha de Segurança Digital
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     INTRODUÇÃO
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="info-box">
+    <div class="dot-bar"><span></span><span></span><span></span></div>
+    <span class="big-initial">H</span>
+    <p style="font-size:15px; line-height:1.7;">oje, os <strong>golpes no WhatsApp</strong> estão cada vez mais frequentes, criativos e difíceis de detectar. Usando técnicas de manipulação — como se passar por um familiar desesperado pedindo dinheiro ou fingindo ser o suporte de uma empresa conhecida —, os golpistas tentam roubar dados, clonar contas e causar grandes prejuízos financeiros.</p>
+    <br>
+    <p style="font-size:14.5px; line-height:1.65; clear:both;">A melhor defesa é a <strong>informação</strong>. Conhecer os golpes, aprender a identificá-los e adotar hábitos simples de segurança pode proteger você e sua família.</p>
+  </div>
+
+  <!-- Illo: magnifying glass over phone -->
+  <div class="illo">
+    <svg viewBox="0 0 220 200" width="200" xmlns="http://www.w3.org/2000/svg">
+      <rect x="60" y="20" width="90" height="150" rx="16" fill="#2d2d2d"/>
+      <rect x="68" y="30" width="74" height="128" rx="10" fill="#075e54"/>
+      <rect x="74" y="38" width="62" height="112" rx="7" fill="#128c7e"/>
+      <text x="105" y="100" text-anchor="middle" font-size="32">💬</text>
+      <!-- Magnifying glass -->
+      <circle cx="160" cy="140" r="30" fill="none" stroke="#cc1f1f" stroke-width="7"/>
+      <line x1="183" y1="163" x2="200" y2="180" stroke="#cc1f1f" stroke-width="9" stroke-linecap="round"/>
+      <text x="160" y="149" text-anchor="middle" font-size="22">🔍</text>
+    </svg>
+  </div>
+
+  <p class="lead" style="font-size:17px; font-weight:900; text-align:center; width:100%;">
+    Veja aqui como se proteger dos<br>golpes no WhatsApp.
+  </p>
+</div>
+
+
+<!-- ══════════════════════════════════
+     COMO SE PROTEGER – título
+══════════════════════════════════ -->
+<div class="page section-break">
+  <div class="section-title" style="font-size:72px; text-align:center; line-height:0.95;">COMO<br>SE PROTEGER</div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     ATIVE A VERIFICAÇÃO EM DUAS ETAPAS
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="200" xmlns="http://www.w3.org/2000/svg">
+      <rect x="50" y="20" width="120" height="140" rx="20" fill="#2d2d2d"/>
+      <rect x="60" y="32" width="100" height="116" rx="13" fill="#f8f8f8"/>
+      <!-- Lock icon -->
+      <rect x="82" y="90" width="56" height="42" rx="8" fill="#25d366"/>
+      <path d="M90 90 v-18 a20 20 0 0 1 40 0 v18" fill="none" stroke="#2d2d2d" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="110" cy="108" r="8" fill="white"/>
+      <rect x="107" y="108" width="6" height="12" rx="2" fill="white"/>
+      <!-- Stars/shield -->
+      <text x="158" y="50" font-size="28">🛡️</text>
+      <text x="30" y="55" font-size="24">✅</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">ATIVE A VERIFICAÇÃO EM DUAS ETAPAS</div>
+
+  <p class="lead">
+    A verificação em duas etapas cria uma <strong>camada extra de proteção</strong> na sua conta. Mesmo que alguém tente clonar seu número, não conseguirá acessar o WhatsApp sem o seu PIN secreto.
+  </p>
+
+  <ul class="tip-list">
+    <li>Vá em <strong>Configurações → Conta → Confirmação em duas etapas</strong></li>
+    <li>Crie um PIN de 6 dígitos que só você saiba</li>
+    <li>Adicione um e-mail de recuperação como segurança extra</li>
+    <li>Nunca compartilhe seu PIN com ninguém, nem com a "equipe do WhatsApp"</li>
+  </ul>
+
+  <div class="info-box">
+    <div class="dot-bar"><span></span><span></span><span></span></div>
+    <p><strong>Nunca repasse</strong> os códigos de 6 dígitos que chegam por SMS ao seu celular. Esse código é a chave de acesso à sua conta — quem o pedir está tentando te roubar.</p>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     PROTEJA SUA PRIVACIDADE
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="200" xmlns="http://www.w3.org/2000/svg">
+      <!-- Person -->
+      <circle cx="110" cy="60" r="36" fill="#f0c8a0"/>
+      <rect x="72" y="94" width="76" height="60" rx="14" fill="#6b21a8"/>
+      <!-- Privacy eye-slash -->
+      <ellipse cx="110" cy="62" rx="18" ry="12" fill="white"/>
+      <circle cx="110" cy="62" r="7" fill="#6b21a8"/>
+      <!-- Slash line -->
+      <line x1="92" y1="50" x2="128" y2="74" stroke="#cc1f1f" stroke-width="4" stroke-linecap="round"/>
+      <!-- Gear for settings -->
+      <text x="155" y="45" font-size="28">⚙️</text>
+      <text x="32" y="145" font-size="24">🔒</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">PROTEJA SUA FOTO E PRIVACIDADE</div>
+
+  <p class="lead">
+    Deixar sua foto de perfil visível para <strong>qualquer pessoa</strong> facilita que criminosos criem contas falsas se passando por você para aplicar golpes nos seus contatos.
+  </p>
+
+  <ul class="tip-list">
+    <li>Vá em <strong>Configurações → Privacidade</strong></li>
+    <li>Defina foto, recado e status como visível <strong>apenas para seus contatos</strong></li>
+    <li>Faça o mesmo com a confirmação de leitura e "Visto por último"</li>
+    <li>Revise as permissões do app — câmera, microfone e localização</li>
+  </ul>
+</div>
+
+
+<!-- ══════════════════════════════════
+     NÃO CLIQUE EM LINKS
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="200" xmlns="http://www.w3.org/2000/svg">
+      <!-- Phone with scary link -->
+      <rect x="60" y="10" width="100" height="160" rx="18" fill="#2d2d2d"/>
+      <rect x="68" y="22" width="84" height="136" rx="12" fill="#fff"/>
+      <!-- Message bubble with link -->
+      <rect x="74" y="60" width="72" height="32" rx="8" fill="#dcf8c6"/>
+      <text x="110" y="80" text-anchor="middle" font-size="10" fill="#cc1f1f" font-weight="700">bit.ly/WIN-NOW!!</text>
+      <!-- Cursor about to click -->
+      <text x="128" y="102" font-size="22">👆</text>
+      <!-- Warning sign -->
+      <polygon points="30,160 60,110 90,160" fill="#f0ad00"/>
+      <text x="60" y="152" text-anchor="middle" font-size="20" font-weight="900" fill="white">!</text>
+      <!-- Red X -->
+      <text x="155" y="80" font-size="30">🚫</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">NÃO CLIQUE EM TODOS OS LINKS QUE RECEBE</div>
+
+  <p class="lead">
+    Links maliciosos no WhatsApp são usados para roubar dados, instalar vírus e sequestrar contas. Golpistas criam <strong>senso de urgência</strong> ou oferecem prêmios impossíveis para te apressar.
+  </p>
+
+  <ul class="tip-list">
+    <li>Analise o endereço: golpistas trocam letras (ex.: "0" no lugar de "o")</li>
+    <li>Na dúvida, <strong>não clique</strong></li>
+    <li>Desconfie mesmo de mensagens vindas de conhecidos — a conta pode estar clonada</li>
+    <li>Use outro meio para confirmar com quem supostamente te enviou o link</li>
+  </ul>
+</div>
+
+
+<!-- ══════════════════════════════════
+     CUIDADO COM SEU NÚMERO
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="180" xmlns="http://www.w3.org/2000/svg">
+      <text x="110" y="90" text-anchor="middle" font-size="80">📋</text>
+      <text x="170" y="55" font-size="32">❌</text>
+      <text x="30" y="160" font-size="26">🕵️</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">CUIDADO ONDE COLOCA SEU NÚMERO</div>
+
+  <p class="lead">
+    Muitas vezes são nossos próprios cadastros na internet que abrem portas para golpistas. Seu número é valioso — proteja-o.
+  </p>
+
+  <ul class="tip-list">
+    <li>Evite sorteios e testes online — geralmente servem apenas para coletar telefones</li>
+    <li>Ao se cadastrar em sites, desmarque <strong>"Aceito receber ofertas por parceiros via WhatsApp"</strong></li>
+    <li>Só coloque seu telefone em plataformas grandes e conhecidas (bancos, lojas sérias)</li>
+    <li>Nunca digite seu número em sites desconhecidos para "ver receita" ou "baixar arquivo"</li>
+  </ul>
+</div>
+
+
+<!-- ══════════════════════════════════
+     LIGUE PARA CONFIRMAR
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="190" xmlns="http://www.w3.org/2000/svg">
+      <!-- Two phones -->
+      <rect x="20" y="40" width="70" height="110" rx="14" fill="#2d2d2d"/>
+      <rect x="27" y="50" width="56" height="88" rx="9" fill="#25d366"/>
+      <text x="55" y="100" text-anchor="middle" font-size="28">📞</text>
+      <rect x="130" y="40" width="70" height="110" rx="14" fill="#2d2d2d"/>
+      <rect x="137" y="50" width="56" height="88" rx="9" fill="#25d366"/>
+      <text x="165" y="100" text-anchor="middle" font-size="28">📲</text>
+      <!-- Arrow between -->
+      <text x="105" y="102" text-anchor="middle" font-size="22">↔️</text>
+      <text x="105" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#cc1f1f" font-family="Nunito, sans-serif">CONFIRME ANTES DO PIX!</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">LIGUE PARA CONFIRMAR PEDIDOS DE DINHEIRO</div>
+
+  <p class="lead">
+    Se um familiar ou amigo pedir dinheiro via WhatsApp usando um número novo ou diferente, <strong>não transfira nada</strong> antes de confirmar pessoalmente ou por vídeo.
+  </p>
+
+  <ul class="tip-list">
+    <li>Ligue para o <strong>número antigo</strong> que você já tem salvo</li>
+    <li>Faça uma chamada de <strong>vídeo</strong> para ver o rosto da pessoa</li>
+    <li>Não aja pela emoção — golpistas criam urgência proposital</li>
+    <li>Combine uma <strong>palavra-código secreta</strong> com parentes próximos</li>
+  </ul>
+
+  <div class="info-box">
+    <div class="dot-bar"><span></span><span></span><span></span></div>
+    <p>A maioria das vítimas do golpe do familiar transferiu dinheiro em menos de 5 minutos. A pressa é a principal arma do golpista.</p>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     CONHEÇA OS GOLPES – título
+══════════════════════════════════ -->
+<div class="page section-break">
+  <div class="section-title" style="font-size:62px; text-align:center; line-height:0.95;">CONHEÇA OS<br>PRINCIPAIS<br>GOLPES</div>
+  <div class="info-box" style="margin-top:20px;">
+    <div class="dot-bar"><span></span><span></span><span></span></div>
+    <p style="font-size:14.5px; line-height:1.65;">Conhecer os golpes ajuda a identificar as armadilhas antes de cair nelas. Alguns roubam dinheiro direto, outros sequestram sua conta para atacar seus contatos.</p>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     GOLPE: VAGAS DE EMPREGO
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="200" xmlns="http://www.w3.org/2000/svg">
+      <text x="110" y="100" text-anchor="middle" font-size="80">💼</text>
+      <text x="168" y="55" font-size="36">❌</text>
+      <!-- Money trap -->
+      <rect x="30" y="130" width="60" height="30" rx="8" fill="#cc1f1f" opacity="0.85"/>
+      <text x="60" y="151" text-anchor="middle" font-size="12" fill="white" font-weight="700">TAXA R$??</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">VAGAS DE EMPREGO MILAGROSAS</div>
+
+  <p class="lead">
+    Mensagens de números desconhecidos oferecendo <strong>ganhos altos por poucas horas de trabalho</strong> — curtir vídeos, avaliar produtos — são armadilhas que exploram a necessidade das pessoas.
+  </p>
+
+  <ul class="tip-list">
+    <li>No começo, pagam pequenos valores para ganhar sua confiança</li>
+    <li>Depois exigem que você <strong>pague taxas ou faça PIX</strong> para liberar tarefas e salários maiores</li>
+    <li>Somem com seu dinheiro assim que recebem o pagamento</li>
+  </ul>
+
+  <div class="golpe-card" style="border-left-color:#2d7a2d;">
+    <div class="golpe-rule">✅ A regra de ouro: Empresas sérias <strong>nunca</strong> cobram para você trabalhar e não contratam por mensagens genéricas no WhatsApp.</div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     GOLPE: PIX MILAGROSO
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="200" xmlns="http://www.w3.org/2000/svg">
+      <!-- Pix logo simplified -->
+      <polygon points="110,20 180,80 110,140 40,80" fill="#32bcad" opacity="0.9"/>
+      <polygon points="110,45 155,80 110,115 65,80" fill="white" opacity="0.9"/>
+      <!-- Arrow x10 -->
+      <text x="110" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#32bcad">PIX</text>
+      <text x="155" y="38" font-size="28">💸</text>
+      <!-- Villain waiting -->
+      <text x="30" y="160" font-size="32">😈</text>
+      <text x="70" y="170" font-size="12" font-weight="700" fill="#cc1f1f" font-family="Nunito,sans-serif">CONTA LARANJA</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">O FALSO "URUBU DO PIX"</div>
+
+  <p class="lead">
+    Promete o impossível: <strong>envie R$ 100 e receba R$ 1.000 de volta</strong>. Usa personagens famosos e tabelas coloridas para parecer confiável.
+  </p>
+
+  <ul class="tip-list">
+    <li>Não existe robô investidor, falha no banco ou "bug do PIX"</li>
+    <li>É um esquema Ponzi (pirâmide financeira)</li>
+    <li>Você envia o PIX para uma conta laranja ou roubada</li>
+    <li>Assim que o pagamento é feito, <strong>te bloqueiam imediatamente</strong></li>
+  </ul>
+
+  <div class="emergency">
+    <strong>⚠️ Lembre-se:</strong> Nenhum sistema financeiro legítimo multiplica dinheiro em minutos. Se parece bom demais para ser verdade, <strong>é golpe</strong>.
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     GOLPE: AVALIE E GANHE
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="190" xmlns="http://www.w3.org/2000/svg">
+      <text x="110" y="90" text-anchor="middle" font-size="72">👗</text>
+      <text x="162" y="52" font-size="28">⭐</text>
+      <text x="42" y="52" font-size="28">⭐</text>
+      <!-- Tax label -->
+      <rect x="65" y="120" width="90" height="34" rx="10" fill="#cc1f1f"/>
+      <text x="110" y="142" text-anchor="middle" font-size="13" fill="white" font-weight="700">TAXA DE LIBERAÇÃO 💸</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">AVALIE E GANHE UMA RENDA EXTRA</div>
+
+  <p class="lead">
+    Promete que grandes marcas de moda pagam para você avaliar looks e coleções. A <strong>cilada</strong> aparece na hora de sacar o dinheiro.
+  </p>
+
+  <ul class="tip-list">
+    <li>Os golpistas dizem que você precisa pagar uma <strong>"taxa de inscrição" ou "imposto de liberação"</strong></li>
+    <li>Assim que o PIX é feito, o app some do ar e você não recebe nada</li>
+    <li>Marcas famosas <strong>nunca</strong> cobram taxas para você avaliar produtos</li>
+  </ul>
+</div>
+
+
+<!-- ══════════════════════════════════
+     GOLPE: CHAMADA DE VÍDEO
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="200" xmlns="http://www.w3.org/2000/svg">
+      <!-- Phone incoming call -->
+      <rect x="55" y="20" width="110" height="150" rx="20" fill="#2d2d2d"/>
+      <rect x="63" y="30" width="94" height="128" rx="13" fill="#1a1a2e"/>
+      <!-- Video camera icon -->
+      <rect x="75" y="55" width="60" height="42" rx="8" fill="#cc1f1f" opacity="0.85"/>
+      <polygon points="135,65 155,72 135,79" fill="#cc1f1f" opacity="0.85"/>
+      <text x="105" y="81" text-anchor="middle" font-size="18" fill="white">📹</text>
+      <!-- Screenshot icon -->
+      <text x="155" y="50" font-size="24">📸</text>
+      <!-- Warning -->
+      <text x="30" y="155" font-size="26">🚨</text>
+      <text x="72" y="115" text-anchor="middle" font-size="9" fill="#f0ad00" font-weight="700" font-family="Nunito,sans-serif">NÚMERO DESCONHECIDO</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">CHAMADAS DE VÍDEO DE DESCONHECIDOS</div>
+
+  <p class="lead">
+    Um dos golpes mais perigosos. O criminoso liga por vídeo e, quando você atende, <strong>tira um print do seu rosto</strong> junto a imagens comprometedoras para te chantagear.
+  </p>
+
+  <ul class="tip-list">
+    <li>A tela do golpista fica escura ou mostra imagens inapropriadas</li>
+    <li>Ele captura sua imagem e ameaça divulgar o print</li>
+    <li><strong>Nunca atenda</strong> chamadas de vídeo de números desconhecidos</li>
+    <li>Ative a função que silencia chamadas de números desconhecidos no WhatsApp</li>
+  </ul>
+</div>
+
+
+<!-- ══════════════════════════════════
+     GOLPE: PLATAFORMA DE JOGOS
+══════════════════════════════════ -->
+<div class="page white-bg">
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="200" xmlns="http://www.w3.org/2000/svg">
+      <text x="110" y="90" text-anchor="middle" font-size="72">🎰</text>
+      <text x="155" y="50" font-size="30">🔒</text>
+      <rect x="30" y="130" width="80" height="30" rx="8" fill="#cc1f1f"/>
+      <text x="70" y="150" text-anchor="middle" font-size="11" fill="white" font-weight="700">PAGUE PARA SACAR</text>
+    </svg>
+  </div>
+
+  <div class="section-title smaller">GOLPE DA PLATAFORMA DE JOGOS</div>
+
+  <p class="lead">
+    Grupos de WhatsApp prometem bugs, bônus de cadastro ou robôs que garantem vitória no Tigrinho e outros cassinos online. <strong>A plataforma é falsa.</strong>
+  </p>
+
+  <ul class="tip-list">
+    <li>No início, simulam que você está ganhando muito</li>
+    <li>Na hora de sacar, a plataforma "trava" e exige um PIX de taxa</li>
+    <li>Após o pagamento, bloqueiam sua conta e somem com tudo</li>
+    <li>Desconfie de links recebidos em grupos de números estrangeiros</li>
+  </ul>
+</div>
+
+
+<!-- ══════════════════════════════════
+     CAÍ NO GOLPE – título
+══════════════════════════════════ -->
+<div class="page section-break">
+  <div class="section-title" style="font-size:62px; text-align:center; line-height:0.95;">CAÍ NO<br>GOLPE,<br>E AGORA?</div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     PASSO A PASSO
+══════════════════════════════════ -->
+<div class="page white-bg" style="gap:16px;">
+  <div class="section-title smaller">PASSO A PASSO RÁPIDO</div>
+  <p class="lead" style="font-size:14.5px;">Se você foi vítima, não perca tempo com vergonha. <strong>Mantenha a calma e aja rápido:</strong></p>
+
+  <div class="step-box">
+    <div class="step-num">01</div>
+    <div class="step-content">
+      <strong>📱 Acione o MED no Banco</strong><br>
+      Se fez um PIX, ligue <strong>imediatamente</strong> para o seu banco e peça o <strong>MED (Mecanismo Especial de Devolução)</strong>. Faça isso nas primeiras 2 horas para tentar bloquear o dinheiro do golpista.
+    </div>
+  </div>
+
+  <div class="step-box">
+    <div class="step-num">02</div>
+    <div class="step-content">
+      <strong>📸 Guarde as Provas</strong><br>
+      Tire prints de toda a conversa (com o número do golpista visível) e do comprovante do PIX. <strong>Não apague nada.</strong>
+    </div>
+  </div>
+
+  <div class="step-box">
+    <div class="step-num">03</div>
+    <div class="step-content">
+      <strong>💻 Faça um B.O. Online</strong><br>
+      Acesse o site da Polícia Civil do seu estado e registre um Boletim de Ocorrência por <strong>estelionato/fraude virtual</strong>, anexando as provas.
+    </div>
+  </div>
+
+  <div class="step-box">
+    <div class="step-num">04</div>
+    <div class="step-content">
+      <strong>🗣️ Avise seus Contatos</strong><br>
+      Se seu WhatsApp foi clonado, ligue ou mande SMS para parentes e amigos avisando para <strong>não fazerem nenhum pagamento</strong> em seu nome.
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════
+     ENCERRAMENTO
+══════════════════════════════════ -->
+<div class="page" style="gap:20px; justify-content:center; align-items:center; text-align:center;">
+
+  <div class="illo">
+    <svg viewBox="0 0 220 180" width="200" xmlns="http://www.w3.org/2000/svg">
+      <!-- Shield with checkmark -->
+      <path d="M110 15 L175 45 L175 110 Q175 155 110 175 Q45 155 45 110 L45 45 Z" fill="#25d366" opacity="0.9"/>
+      <path d="M80 95 L100 118 L142 72" stroke="white" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Stars around -->
+      <text x="30" y="50" font-size="20">⭐</text>
+      <text x="170" y="50" font-size="20">⭐</text>
+      <text x="15" y="120" font-size="16">✨</text>
+      <text x="185" y="120" font-size="16">✨</text>
+    </svg>
+  </div>
+
+  <div class="title-red" style="font-size:58px; line-height:0.95; text-align:center;">A SEGURANÇA<br>ESTÁ EM<br>SUAS MÃOS</div>
+
+  <div class="saiba-mais">
+    <div class="dot-bar"><span></span><span></span><span></span></div>
+    <p>Os golpistas contam com a nossa pressa, distração e medo. Seu maior escudo sempre será a <strong>calma</strong> e a <strong>informação</strong>. Na dúvida, não clique, não transfira e não tenha vergonha de perguntar.</p>
+    <br>
+    <p><strong>Compartilhe esta cartilha</strong> com amigos e familiares, especialmente com os mais velhos. Proteger quem a gente ama também é um ato de segurança.</p>
+    <br>
+    <p>Para mais dicas, consulte a Cartilha de Segurança para Internet:<br>
+    <a href="https://cartilha.cert.br/" target="_blank">cartilha.cert.br</a></p>
+  </div>
+
+  <div class="prod-footer">
+    <small>Produção:</small>
+    Cartilha de Segurança Digital
+  </div>
+</div>
+
+</body>
+</html>

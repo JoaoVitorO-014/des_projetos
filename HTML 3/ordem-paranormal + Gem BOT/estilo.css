@@ -1,0 +1,157 @@
+:root {
+  --fundo: #0b0b0d;
+  --papel: #121216;
+  --texto: #e4e0d8;
+  --fraco: #85808a;
+  --borda: #2c2b33;
+  --sangue: #c4142f;
+  --ok: #4fb37a;
+  --ouro: #d9a520;
+  --roxo: #9b4dff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top, rgba(196, 20, 47, .10), transparent 60%),
+    var(--fundo);
+  color: var(--texto);
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+#app { max-width: 1100px; margin: 0 auto; padding: 28px 20px 60px; }
+
+h1, h2, h3, h4 { font-family: 'Special Elite', 'Courier New', monospace; font-weight: normal; }
+h3 { margin: 26px 0 10px; letter-spacing: 1px; }
+h4 { margin: 16px 0 6px; color: var(--fraco); font-size: 14px; letter-spacing: 2px; text-transform: uppercase; }
+.fraco { color: var(--fraco); }
+
+/* ---------- topo ---------- */
+.topo { border-bottom: 1px solid var(--borda); margin-bottom: 24px; padding-bottom: 12px; }
+.topo h1 { margin: 0; font-size: clamp(26px, 5vw, 40px); letter-spacing: 3px; }
+.topo p { margin: 4px 0 0; color: var(--fraco); }
+.missao-topo { border-bottom-color: var(--cor); }
+
+.grade { display: grid; grid-template-columns: 290px 1fr; gap: 24px; align-items: start; }
+.papel { background: var(--papel); border: 1px solid var(--borda); padding: 22px 24px; }
+.centro { text-align: center; max-width: 620px; margin: 0 auto; }
+
+/* ---------- ficha ---------- */
+.ficha { background: var(--papel); border: 1px solid var(--borda); padding: 18px; }
+.ficha-topo h2 { margin: 0; font-size: 22px; }
+.ficha-topo span { display: block; color: var(--fraco); font-size: 14px; }
+.ficha-topo .nex { color: var(--sangue); font-family: 'Special Elite', monospace; font-size: 18px; margin: 4px 0 10px; }
+
+.barra { position: relative; height: 24px; background: #1d1c22; margin: 6px 0; display: flex; justify-content: space-between; align-items: center; padding: 0 8px; font-size: 13px; }
+.barra .enchimento { position: absolute; inset: 0 auto 0 0; transition: width .5s; opacity: .55; }
+.barra span, .barra b { position: relative; }
+.barra.pv .enchimento { background: var(--sangue); }
+.barra.san .enchimento { background: #3a6fd8; }
+.barra.pe .enchimento { background: var(--roxo); }
+
+.attrs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 12px; text-align: center; }
+.attrs div { border: 1px solid var(--borda); padding: 4px 0; }
+.attrs small { display: block; color: var(--fraco); font-size: 11px; }
+.attrs b { font-size: 18px; }
+.lista { margin: 0; font-size: 14px; }
+
+.pistas { background: var(--papel); border: 1px solid var(--borda); padding: 6px 18px 12px; margin-top: 16px; }
+.pistas ol { padding-left: 20px; margin: 0; font-size: 14px; }
+.pistas li { margin-bottom: 6px; }
+
+/* ---------- botões ---------- */
+.btn {
+  background: transparent; color: var(--texto); border: 1px solid var(--texto);
+  font: inherit; padding: 8px 16px; cursor: pointer; text-align: left;
+  transition: background .15s, border-color .15s;
+}
+.btn:hover:not(:disabled) { background: #1f1e25; border-color: var(--sangue); }
+.btn:disabled { color: var(--fraco); border-color: var(--borda); cursor: default; }
+.btn small { display: block; font-size: 12px; color: var(--fraco); }
+.btn.grande { margin-top: 18px; padding: 12px 22px; font-family: 'Special Elite', monospace; font-size: 17px; }
+.link { background: none; border: 0; color: var(--fraco); font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; padding: 0; }
+.link:hover { color: var(--texto); }
+.mini { background: none; border: 1px solid var(--borda); color: var(--texto); font: inherit; width: 30px; height: 30px; cursor: pointer; }
+.mini:disabled { color: var(--borda); cursor: default; }
+.rodape { margin-top: 26px; font-size: 14px; color: var(--fraco); }
+
+/* ---------- criação ---------- */
+.campo { display: block; font-family: 'Special Elite', monospace; }
+.campo input, .livre input, .livre select {
+  display: block; width: 100%; margin-top: 6px; background: #0e0e11; color: var(--texto);
+  border: 1px solid var(--borda); padding: 10px; font: inherit;
+}
+.campo input:focus, .livre input:focus { outline: none; border-color: var(--sangue); }
+
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.cartao { background: #0e0e11; color: var(--texto); border: 1px solid var(--borda); padding: 12px; font: inherit; text-align: left; cursor: pointer; }
+.cartao b { font-family: 'Special Elite', monospace; font-size: 18px; display: block; }
+.cartao small { display: block; margin-top: 6px; font-size: 13px; }
+.cartao.sel, .chip.sel { border-color: var(--sangue); box-shadow: inset 0 0 0 1px var(--sangue); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: #0e0e11; color: var(--texto); border: 1px solid var(--borda); padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.chip:hover:not(:disabled) { border-color: var(--texto); }
+.chip:disabled { color: var(--borda); cursor: default; }
+
+.attrs-criacao { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; }
+.attr { display: flex; align-items: center; gap: 10px; border: 1px solid var(--borda); padding: 6px 10px; }
+.attr span { flex: 1; }
+.attr b { width: 16px; text-align: center; font-size: 18px; }
+
+/* ---------- arquivo ---------- */
+.arquivo { list-style: none; padding: 0; margin: 0; }
+.arquivo li { padding: 8px 0; border-bottom: 1px dashed var(--borda); font-size: 14px; }
+.selo { display: inline-block; border: 1px solid var(--cor); color: var(--cor); font-family: 'Special Elite', monospace; font-size: 12px; padding: 1px 8px; margin-right: 6px; text-transform: uppercase; letter-spacing: 1px; }
+
+/* ---------- missão ---------- */
+#feed { max-height: 62vh; overflow-y: auto; padding-right: 6px; cursor: default; }
+.briefing { border-left: 3px solid var(--sangue); background: #0e0e11; padding: 10px 14px; margin-bottom: 16px; }
+.briefing small { color: var(--sangue); font-family: 'Special Elite', monospace; letter-spacing: 2px; }
+.briefing p { margin: 6px 0 0; }
+.narrativa { margin: 0 0 14px; }
+.acao { color: var(--ouro); margin: 18px 0 6px; }
+.efeito { color: var(--ok); font-size: 14px; margin: -6px 0 14px; }
+.efeito.ruim { color: var(--sangue); }
+.pista { color: var(--ouro); font-size: 14px; margin: -6px 0 14px; }
+.ritual { color: var(--cor); margin: 16px 0 6px; }
+
+.rolagem { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; margin-bottom: 14px; }
+.dado {
+  display: inline-grid; place-items: center; width: 30px; height: 30px; border: 1px solid var(--borda);
+  color: var(--fraco); font-weight: bold; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  background: #1d1c22;
+}
+.dado.usado { color: var(--texto); background: #34323d; }
+.dado.crit { color: var(--ok); }
+.dado.des { color: var(--sangue); }
+.rolando .dado { animation: rolar .6s ease-out; }
+@keyframes rolar { 0% { transform: rotate(-200deg) scale(.4); opacity: 0; } 100% { transform: none; opacity: 1; } }
+.ok { color: var(--ok); }
+.falha { color: var(--sangue); }
+
+#controles { border-top: 1px solid var(--borda); margin-top: 10px; padding-top: 16px; }
+.opcoes { display: grid; gap: 8px; }
+.livre { display: grid; grid-template-columns: 1fr 160px auto; gap: 8px; margin-top: 14px; align-items: end; }
+.livre input, .livre select { margin: 0; }
+.rituais { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.ritual-btn { border-color: var(--cor); }
+.ritual-btn:hover:not(:disabled) { border-color: var(--cor); box-shadow: 0 0 12px var(--cor); }
+
+.carregando { color: var(--fraco); font-style: italic; animation: pulsar 1.4s infinite; }
+@keyframes pulsar { 50% { opacity: .3; } }
+
+.desfecho h3 { margin-top: 0; font-size: 24px; }
+.desfecho.vitoria h3 { color: var(--ok); }
+.desfecho.derrota h3, .desfecho.morte h3, .desfecho.loucura h3 { color: var(--sangue); }
+
+@media (max-width: 800px) {
+  .grade { grid-template-columns: 1fr; }
+  .livre { grid-template-columns: 1fr; }
+  #feed { max-height: none; }
+}
