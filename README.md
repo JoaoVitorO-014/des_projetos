@@ -46,6 +46,7 @@ Todo o projeto foi feito com **custo zero**: nenhum serviço pago, nenhuma chave
 | [**EPA**](./EPA) | Arduino | Varal automático com servo motor e sensor de água (projeto de Portas Abertas) |
 | [**HTML**](./HTML) | Desenvolvimento web | Primeiras páginas e estrutura |
 | [**HTML 2**](./HTML%202) | Desenvolvimento web | Continuação, com mais recursos |
+| [**HTML 3**](./HTML%203) | Desenvolvimento web | Etapa mais avançada do estudo de web |
 | [**IPSSI**](./IPSSI) | Segurança de dados | Matéria focada em segurança de dados |
 | [**PAM**](./PAM) | Desenvolvimento mobile | Aplicativos mobile, principalmente com React Native |
 | [**TPA (lógica)**](./TPA%20%28logica%29) | Lógica de programação | Algoritmos escritos em Portugol |
@@ -65,8 +66,8 @@ Estudos de **banco de dados**: como organizar as informações em tabelas, relac
 ### 🖥️ C# Forms
 Programas desktop em **C# com Windows Forms**, com telas, botões, campos e regras de negócio.
 
-### 🌐 HTML e HTML 2
-Os primeiros passos no **desenvolvimento web**. A pasta *HTML* traz a base (estrutura e conteúdo das páginas) e a *HTML 2* dá sequência com mais recursos.
+### 🌐 HTML, HTML 2 e HTML 3
+A trilha de **desenvolvimento web**, em três etapas. A pasta *HTML* traz a base (estrutura e conteúdo das páginas), a *HTML 2* dá sequência com mais recursos e a *HTML 3* fecha com a etapa mais avançada.
 
 ### 🧠 TPA (lógica)
 Os exercícios de **lógica de programação** escritos em **Portugol**: variáveis, condições, repetições e a forma de pensar que sustenta todo o resto.
@@ -78,7 +79,7 @@ Os exercícios de **lógica de programação** escritos em **Portugol**: variáv
 ```mermaid
 flowchart LR
     A["🧠 Lógica<br/>TPA (Portugol)"] --> B["🖥️ Desktop<br/>C# Forms"]
-    A --> C["🌐 Web<br/>HTML e HTML 2"]
+    A --> C["🌐 Web<br/>HTML, HTML 2 e HTML 3"]
     B --> D["🗄️ Banco de dados<br/>BD"]
     C --> D
     D --> E["📱 Mobile<br/>PAM (React Native)"]
