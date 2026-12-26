@@ -1,0 +1,42 @@
+D:\escola\2025\DS\Lista2\Lista2\bin\Debug\Lista2.exe.config
+D:\escola\2025\DS\Lista2\Lista2\bin\Debug\Lista2.exe
+D:\escola\2025\DS\Lista2\Lista2\bin\Debug\Lista2.pdb
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.csproj.AssemblyReference.cache
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.Form1.resources
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.Form2.resources
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.Form3.resources
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.Properties.Resources.resources
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.csproj.GenerateResource.cache
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.csproj.CoreCompileInputs.cache
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.exe
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.pdb
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.Form4.resources
+D:\escola\2025\DS\Lista2\Lista2\obj\Debug\Lista2.Menu.resources
+D:\escola\2025\DS\Lista de Exec\Lista2\bin\Debug\Lista2.exe.config
+D:\escola\2025\DS\Lista de Exec\Lista2\bin\Debug\Lista2.exe
+D:\escola\2025\DS\Lista de Exec\Lista2\bin\Debug\Lista2.pdb
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.csproj.AssemblyReference.cache
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.Form1.resources
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.Form2.resources
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.Form3.resources
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.Form4.resources
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.Menu.resources
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.Properties.Resources.resources
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.csproj.GenerateResource.cache
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.csproj.CoreCompileInputs.cache
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.exe
+D:\escola\2025\DS\Lista de Exec\Lista2\obj\Debug\Lista2.pdb
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\bin\Debug\Lista2.exe.config
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\bin\Debug\Lista2.exe
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\bin\Debug\Lista2.pdb
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.csproj.AssemblyReference.cache
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.Form1.resources
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.Form2.resources
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.Form3.resources
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.Form4.resources
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.Menu.resources
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.Properties.Resources.resources
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.csproj.GenerateResource.cache
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.csproj.CoreCompileInputs.cache
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.exe
+D:\escola\2025\DS\Lista de Exec - JOAO VITOR\Lista2\obj\Debug\Lista2.pdb

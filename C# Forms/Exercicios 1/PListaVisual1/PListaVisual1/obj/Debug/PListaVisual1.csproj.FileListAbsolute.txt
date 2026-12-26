@@ -1,0 +1,24 @@
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\bin\Debug\PListaVisual1.exe.config
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\bin\Debug\PListaVisual1.exe
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\bin\Debug\PListaVisual1.pdb
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.csproj.AssemblyReference.cache
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.frmExerc1.resources
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.frmExerc2.resources
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.frmExerc3.resources
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.Properties.Resources.resources
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.csproj.GenerateResource.cache
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.csproj.CoreCompileInputs.cache
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.exe
+D:\2 DS\DS\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.pdb
+D:\Lista1\PListaVisual1\PListaVisual1\bin\Debug\PListaVisual1.exe.config
+D:\Lista1\PListaVisual1\PListaVisual1\bin\Debug\PListaVisual1.exe
+D:\Lista1\PListaVisual1\PListaVisual1\bin\Debug\PListaVisual1.pdb
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.csproj.AssemblyReference.cache
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.frmExerc1.resources
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.frmExerc2.resources
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.frmExerc3.resources
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.Properties.Resources.resources
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.csproj.GenerateResource.cache
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.csproj.CoreCompileInputs.cache
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.exe
+D:\Lista1\PListaVisual1\PListaVisual1\obj\Debug\PListaVisual1.pdb

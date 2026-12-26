@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Boas-vindas</title>
+</head>
+
+<body >
+
+    <h1>pagina teste</h1>
+
+    <p>Digite 2 numeros:</p>
+
+    <input type="number" id="nota1" placeholder="nota 1">
+    <br><br>
+
+    <input type="number" id="nota2" placeholder="nota 2">
+    <br><br>
+
+    <button onclick="teste()">Exibir mensagem</button>
+
+    <script>
+
+
+        function teste() {
+            const media = 5 ;
+            let nota1 = document.getElementById("nota1").value;
+          
+
+              if ( media > nota1) {
+                alert("Aprovado");
+              } else if (media =5 ){
+                alert("Recupéraçao");
+              }else if (media <nota1 ) {
+                 alert("Reprovado");
+              }
+        }
+    </script>
+
+</body>
+</html>
+

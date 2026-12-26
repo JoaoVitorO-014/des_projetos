@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Boas-vindas</title>
+</head>
+
+<body >
+
+    <h1>pagina teste</h1>
+    <p>Digite o valor do produto:</p>
+    
+    <input type="number" id="idade" placeholder="Digite sua idade">
+    <input type="text" id="nome" placeholder="Digite seu nome">
+    
+    <br><br>
+
+    <br><br>
+
+    <button onclick="teste()">Exibir mensagem</button>
+    <script>
+      
+       
+       function teste() {
+        let nome = document.getElementById("nome").value;
+        let idade = Number(document.getElementById("idade").value);
+
+         alert("Seja bem vindo, "+ nome + " e sua idade e ,"+ idade+ "");
+
+
+
+
+        }
+    </script>
+
+</body>
+</html>
+

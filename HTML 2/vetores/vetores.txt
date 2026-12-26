@@ -1,0 +1,17 @@
+vetor1 ->
+html: permite que o usuário selecione o nome de um pais em uma lista.
+php: cria um vetor com índice de nome do pais e conteúdo de nome da sua capital. A partir do nome do país selecionado exibe sua capital utilizando o vetor.
+
+vetor2 -> 
+php: cria 3 vetores. Atribui valores numéricos aos 2 primeiros e gera o terceiro a partir da soma dos valores dos dois primeiros vetores.
+
+vetor3 ->
+html: permite ao usuário digitar uma data qualquer.
+php: a partir da data digitada gera uma data por extenso. Utiliza vetor de nomes do dia da semana e nomes dos meses.
+
+vetor4 ->
+php: idem vetor3, porém cria uma function que gera data por extenso a partir da data atual. Function pronta para usar em web site.
+
+vetor5 ->
+php: Exibe uma saudação referente ao horário de acesso (Bom dia / Boa Tarde / Boa Noite). Utiliza configuração de fuso horário.
+ 
